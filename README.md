@@ -12,19 +12,3 @@ Train KNN - With optional k auto-tuning
 Build Vector DB - ChromaDB for semantic search
 Ready - Analyze new documents
 
-ey Methods
-Pipeline Class
-pythonpipeline = Pipeline(config)
-
-# Run complete pipeline
-pipeline.run(documents)
-
-# Analyze new text (prediction + similar sections)
-result = pipeline.analyze(text, top_k=5)
-
-# Search for similar sections
-results = pipeline.search(query, top_k=10)
-The library uses two separate zero-shot models:
-
-Filter Model - For document filtering (Step 1)
-Classification Model - For section classification (Step 3)
